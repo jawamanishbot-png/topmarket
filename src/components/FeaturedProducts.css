@@ -1,0 +1,27 @@
+.featured {
+  padding: 4rem 0;
+}
+
+.featured__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.featured__scroll {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding: 1rem 0 1.5rem;
+  cursor: grab;
+  scrollbar-width: none;
+}
+
+.featured__scroll::-webkit-scrollbar { display: none; }
+.featured__scroll--dragging { cursor: grabbing; user-select: none; }
+
+.featured__scroll > * {
+  scroll-snap-align: start;
+}
